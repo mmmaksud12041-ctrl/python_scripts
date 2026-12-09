@@ -10,3 +10,21 @@ def hash_simulation():
 
 hash_simulation()
 
+#OP
+
+#Write a Python programming to simulate a phishing login page that collects username and password and stores them in a file
+def phishing_simulation():
+    print("-------BANK LOGIN PORTAL--------")
+
+username = input("Enter Your Username:")
+password = input("Enter Your Password:")
+
+print("\nProcessing....\n")
+
+with open("credentials.txt","a") as file1:
+    file1.write(f"{username} : {password}\n")
+
+print("Login Failed! Please try again later.")
+
+phishing_simulation()
+
